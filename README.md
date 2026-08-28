@@ -4,13 +4,13 @@ A recipe discovery + weekly meal-planning app built with **Svelte 5 / SvelteKit*
 on the front end and a reusable **StencilJS** web-component library
 (`reciplan-ui`) consumed as a published **npm package**.
 
-- 🔗 **GitHub repo:** `<ADD LINK>`
-- 📦 **npm package (reciplan-ui):** `<ADD LINK, e.g. https://www.npmjs.com/package/reciplan-ui>`
-- 🌐 **Deployed app:** `<ADD LINK, e.g. Vercel/Netlify URL>`
+- 🔗 **GitHub repo:** https://github.com/sravani-t5/recipe-finder-meal-planner
+- 📦 **npm package (reciplan-ui):** https://www.npmjs.com/package/reciplan-ui
+- 🌐 **Deployed app:** https://recipe-finder-meal-planner-five.vercel.app
 
 ---
 
-## 1. Project structure
+## 1. Project structures
 
 ```
 recipe-planner-project/
