@@ -1,0 +1,68 @@
+:host {
+  display: block;
+  font-family: system-ui, sans-serif;
+}
+
+.slot {
+  min-height: 92px;
+  border: 1.5px dashed #d8d8d8;
+  border-radius: 10px;
+  padding: 8px;
+  cursor: pointer;
+  position: relative;
+  background: #fafafa;
+}
+
+.slot:not(.empty) {
+  border-style: solid;
+  border-color: #ffd7c2;
+  background: #fff;
+}
+
+.meal-type {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  color: #b3b3b3;
+  font-size: 0.85rem;
+}
+
+.filled-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filled-state img {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.title {
+  font-size: 0.82rem;
+  flex: 1;
+  color: #222;
+}
+
+.remove-btn {
+  border: none;
+  background: transparent;
+  color: #999;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.remove-btn:hover {
+  color: #e0245e;
+}

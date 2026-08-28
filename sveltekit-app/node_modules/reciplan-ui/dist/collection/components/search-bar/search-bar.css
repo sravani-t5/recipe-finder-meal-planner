@@ -1,0 +1,40 @@
+:host {
+  display: block;
+  font-family: system-ui, sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 180px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  padding: 6px 4px;
+}
+
+.submit-btn {
+  border: none;
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 8px;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
